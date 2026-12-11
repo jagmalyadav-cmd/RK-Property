@@ -1,6 +1,6 @@
 
 const CONFIG = {
-  API_URL: "https://script.google.com/macros/s/AKfycbw8-UNJU4uedZbrSOemM2V4OS-MbGRJYaf8Edib4T0-eU3Z--PK_xMuQeqONzMDFmW4/exec",
+  API_URL: "https://script.google.com/macros/s/AKfycbx5GTxflZxazrkQp1_czixVYCS3tpHXzl3_OMYXhgCbw0iUuR0i_7O6SGvw7GYIap8/exec",
   DEALER_WHATSAPP: "918920199743"
 };
 
@@ -26,7 +26,7 @@ function apiRequest(params) {
       return;
     }
 
-    const callback = "delight_" +
+    const callback = "RKproperty" +
       Date.now() + "_" +
       Math.random().toString(36).slice(2);
 
@@ -509,7 +509,7 @@ document.getElementById("menuToggle").onclick = () => {
 document.getElementById("dealerContact").href =
   "https://wa.me/" + CONFIG.DEALER_WHATSAPP +
   "?text=" + encodeURIComponent(
-    "Hello, I am interested in properties at Delight Residency Flat."
+    "Hello RK Property, I am interested in property."
   );
 
 // Toast notification
